@@ -14,4 +14,20 @@ Now we need to decide who to sell the case to.
 
 ----------
 
+== May 20 ==
+
+We retconned a little bit.  We are trying to figure out who to sell the case to, the Spaghetti Man or Fabio.  Fabio will give us a ship for the box. The other guy will give us a gun.
+
+We go to the local OsirisCorp and try to trade the box for a ship.
+
+It didn't work, the person we talked to wanted to trade a key that he didn't have.  So we walked away.
+
+Now we're looking for a metallurgist, who can identify what the mystery box is made of.
+
+We found one, we showed him the box, he touched it and died.
+
+A horde of zombies started coming towards us in the store.
+
+We ran, and now our plan is to find a ship, steal it, and fly away.
+
 
