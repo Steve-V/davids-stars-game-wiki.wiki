@@ -31,3 +31,16 @@ A horde of zombies started coming towards us in the store.
 We ran, and now our plan is to find a ship, steal it, and fly away.
 
 
+----------
+
+== June 3 ==
+
+We leveled up!  Yay!
+
+We went to the port to look for someone that we can get a ship from.  As soon as we were there, we saw four dudes in nice suits, they demanded our special box.
+
+We killed one dude, one grabbed the box and ran away, and now we're in combat.
+
+We killed the rest of the dudes, and then got a notification from GaiaCorp that they have a way off our planet.
+
+----------
